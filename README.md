@@ -1,5 +1,4 @@
 <h2>Olá eu sou o Thalles C Nascimento!</h2>
-# Hi 👋, I'm Thalles C. Nascimento
 
 ### Software engineering student, Java and Linux enthusiast.
 
@@ -32,7 +31,7 @@
 
 <div>
   <a href="https://github.com/thallescnas">
-  <img height="180cm" src="https://github-readme-stats.vercel.app/api?username=thallescnas&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180cm" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thallescnas&layout=compact&theme=dracula"/>
+  <img height="180cm" src="https://github-readme-stats-sigma-five.vercel.app/api?username=thallescnas&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <img height="180cm" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=thallescnas&layout=compact&theme=dracula"/>
 </div>
 
